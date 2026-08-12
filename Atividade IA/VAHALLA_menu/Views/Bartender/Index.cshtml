@@ -1,0 +1,89 @@
+﻿@model IEnumerable<VA11HALLA_menu.Domain.Entities.DrinkRecipe>
+
+@{
+    ViewData["Title"] = "VA-11 HALL-A Bartender";
+}
+
+<link rel="stylesheet" href="~/css/cyberpunk.css" />
+
+<div class="bartender-container">
+    <h1>BTC CERTIFIED BARTENDER</h1>
+
+    <!-- Jukebox Audio Player Section -->
+    <div class="jukebox-panel">
+        <h3>JUKEBOX PLAYER</h3>
+        <audio id="jukebox-player" controls>
+            <source src="~/audio/welcome-to-va11halla.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+        </audio>
+        <p class="audio-note">* Place .mp3 files inside wwwroot/audio/ to play songs!</p>
+    </div>
+
+    <!-- Mixer Controls -->
+    <div class="mixer-panel">
+        <div>
+            <label>Adelhyde:</label>
+            <input type="number" id="ad" value="0" min="0" max="10" />
+        </div>
+        <div>
+            <label>Bronson Extract:</label>
+            <input type="number" id="br" value="0" min="0" max="10" />
+        </div>
+        <div>
+            <label>Powdered Delta:</label>
+            <input type="number" id="de" value="0" min="0" max="10" />
+        </div>
+        <div>
+            <label>Flanergide:</label>
+            <input type="number" id="fl" value="0" min="0" max="10" />
+        </div>
+        <div>
+            <label>Karmotrine:</label>
+            <input type="number" id="ka" value="0" min="0" max="10" />
+        </div>
+
+        <div class="checkbox-group">
+            <label><input type="checkbox" id="rocks" /> On the Rocks</label>
+            <label><input type="checkbox" id="aged" /> Aged</label>
+        </div>
+
+        <div>
+            <label>Mix Duration (seconds):</label>
+            <input type="range" id="duration" min="1" max="10" value="3" oninput="document.getElementById('dur-val').innerText = this.value + 's'" />
+            <span id="dur-val">3s</span>
+        </div>
+
+        <button onclick="mixDrink()" class="btn-mix">MIX & SERVE</button>
+    </div>
+
+    <!-- Result Box -->
+    <div id="result-box" class="result-panel">
+        <h2 id="drink-name">...</h2>
+        <p id="drink-details"></p>
+    </div>
+</div>
+
+<script>
+    async function mixDrink() {
+        const payload = {
+            adelhyde: parseInt(document.getElementById('ad').value),
+            bronsonExtract: parseInt(document.getElementById('br').value),
+            powderedDelta: parseInt(document.getElementById('de').value),
+            flanergide: parseInt(document.getElementById('fl').value),
+            karmotrine: parseInt(document.getElementById('ka').value),
+            onTheRocks: document.getElementById('rocks').checked,
+            isAged: document.getElementById('aged').checked,
+            mixDurationSeconds: parseInt(document.getElementById('duration').value)
+        };
+
+        const response = await fetch('/Bartender/Mix', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+        document.getElementById('drink-name').innerText = data.drinkName;
+        document.getElementById('drink-details').innerText = `${data.flavor} | ${data.type} | $${data.price} - ${data.description}`;
+    }
+</script>

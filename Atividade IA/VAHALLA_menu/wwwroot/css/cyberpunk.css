@@ -1,0 +1,41 @@
+﻿body {
+    background-color: #0b0914;
+    color: #00ffff;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 20px;
+}
+
+.bartender-container {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 2px solid #ff0055;
+    padding: 20px;
+    box-shadow: 0 0 15px #ff0055;
+}
+
+.jukebox-panel, .mixer-panel, .result-panel {
+    background: #151124;
+    border: 1px solid #2c2243;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.btn-mix {
+    background: #ff0055;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+    .btn-mix:hover {
+        background: #ff3377;
+        box-shadow: 0 0 10px #ff0055;
+    }
+
+.audio-note {
+    font-size: 0.8rem;
+    color: #8a7ca2;
+}
