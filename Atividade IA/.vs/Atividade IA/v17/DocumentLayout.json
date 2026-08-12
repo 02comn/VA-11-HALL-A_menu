@@ -15,16 +15,16 @@
       "RelativeMoniker": "D:0:0:{07819E26-035A-40CD-9F69-96544FA453B1}|VAHALLA_menu\\VAHALLA_menu.csproj|solutionrelative:vahalla_menu\\views\\bartender\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AEC7726A-DFE7-411E-B011-ADE7A7FE5542}|VA11HALLA_menu.Infrastructure\\VA11HALLA_menu.Infrastructure.csproj|c:\\users\\tarde.cetafest\\desktop\\wawa\\va-11-hall-a_menu\\atividade ia\\va11halla_menu.infrastructure\\repositories\\drinkcatalogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AEC7726A-DFE7-411E-B011-ADE7A7FE5542}|VA11HALLA_menu.Infrastructure\\VA11HALLA_menu.Infrastructure.csproj|solutionrelative:va11halla_menu.infrastructure\\repositories\\drinkcatalogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{07819E26-035A-40CD-9F69-96544FA453B1}|VAHALLA_menu\\VAHALLA_menu.csproj|c:\\users\\tarde.cetafest\\desktop\\wawa\\va-11-hall-a_menu\\atividade ia\\vahalla_menu\\vahalla_menu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{07819E26-035A-40CD-9F69-96544FA453B1}|VAHALLA_menu\\VAHALLA_menu.csproj|solutionrelative:vahalla_menu\\vahalla_menu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07819E26-035A-40CD-9F69-96544FA453B1}|VAHALLA_menu\\VAHALLA_menu.csproj|c:\\users\\tarde.cetafest\\desktop\\wawa\\va-11-hall-a_menu\\atividade ia\\vahalla_menu\\controllers\\bartendercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07819E26-035A-40CD-9F69-96544FA453B1}|VAHALLA_menu\\VAHALLA_menu.csproj|solutionrelative:vahalla_menu\\controllers\\bartendercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEC7726A-DFE7-411E-B011-ADE7A7FE5542}|VA11HALLA_menu.Infrastructure\\VA11HALLA_menu.Infrastructure.csproj|c:\\users\\tarde.cetafest\\desktop\\wawa\\va-11-hall-a_menu\\atividade ia\\va11halla_menu.infrastructure\\repositories\\drinkcatalogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEC7726A-DFE7-411E-B011-ADE7A7FE5542}|VA11HALLA_menu.Infrastructure\\VA11HALLA_menu.Infrastructure.csproj|solutionrelative:va11halla_menu.infrastructure\\repositories\\drinkcatalogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -44,7 +44,7 @@
               "RelativeDocumentMoniker": "VAHALLA_menu\\Program.cs",
               "ToolTip": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VAHALLA_menu\\Program.cs",
               "RelativeToolTip": "VAHALLA_menu\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-12T19:49:20.465Z",
               "EditorCaption": ""
@@ -70,15 +70,15 @@
               "RelativeDocumentMoniker": "VAHALLA_menu\\Views\\Bartender\\Index.cshtml",
               "ToolTip": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VAHALLA_menu\\Views\\Bartender\\Index.cshtml",
               "RelativeToolTip": "VAHALLA_menu\\Views\\Bartender\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-08-12T19:48:14.947Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "VAHALLA_menu",
+              "DocumentIndex": 3,
+              "Title": "VAHALLA_menu.csproj",
               "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VAHALLA_menu\\VAHALLA_menu.csproj",
               "RelativeDocumentMoniker": "VAHALLA_menu\\VAHALLA_menu.csproj",
               "ToolTip": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VAHALLA_menu\\VAHALLA_menu.csproj",
@@ -90,26 +90,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "BartenderController.cs",
               "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VAHALLA_menu\\Controllers\\BartenderController.cs",
               "RelativeDocumentMoniker": "VAHALLA_menu\\Controllers\\BartenderController.cs",
               "ToolTip": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VAHALLA_menu\\Controllers\\BartenderController.cs",
               "RelativeToolTip": "VAHALLA_menu\\Controllers\\BartenderController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-12T19:46:41.703Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "DrinkCatalogRepository.cs",
               "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VA11HALLA_menu.Infrastructure\\Repositories\\DrinkCatalogRepository.cs",
               "RelativeDocumentMoniker": "VA11HALLA_menu.Infrastructure\\Repositories\\DrinkCatalogRepository.cs",
               "ToolTip": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VA11HALLA_menu.Infrastructure\\Repositories\\DrinkCatalogRepository.cs",
               "RelativeToolTip": "VA11HALLA_menu.Infrastructure\\Repositories\\DrinkCatalogRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-12T19:43:11.038Z",
               "EditorCaption": ""

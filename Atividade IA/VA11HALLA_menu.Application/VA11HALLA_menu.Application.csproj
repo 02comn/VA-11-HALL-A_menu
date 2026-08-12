@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\VA11HALLA_menu.Domain\VA11HALLA_menu.Domain.csproj" />
+  </ItemGroup>
+
 </Project>

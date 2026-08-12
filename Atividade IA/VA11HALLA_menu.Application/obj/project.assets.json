@@ -1,11 +1,30 @@
 {
   "version": 3,
   "targets": {
-    "net8.0": {}
+    "net8.0": {
+      "VA11HALLA_menu.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/VA11HALLA_menu.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/VA11HALLA_menu.Domain.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "VA11HALLA_menu.Domain/1.0.0": {
+      "type": "project",
+      "path": "../VA11HALLA_menu.Domain/VA11HALLA_menu.Domain.csproj",
+      "msbuildProject": "../VA11HALLA_menu.Domain/VA11HALLA_menu.Domain.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net8.0": []
+    "net8.0": [
+      "VA11HALLA_menu.Domain >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\tarde.cetafest\\.nuget\\packages\\": {},
@@ -39,7 +58,11 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VA11HALLA_menu.Domain\\VA11HALLA_menu.Domain.csproj": {
+              "projectPath": "C:\\Users\\tarde.cetafest\\Desktop\\wawa\\VA-11-HALL-A_menu\\Atividade IA\\VA11HALLA_menu.Domain\\VA11HALLA_menu.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

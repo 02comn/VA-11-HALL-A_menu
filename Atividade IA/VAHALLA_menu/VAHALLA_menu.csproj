@@ -6,4 +6,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\VA11HALLA_menu.Application\VA11HALLA_menu.Application.csproj" />
+    <ProjectReference Include="..\VA11HALLA_menu.Domain\VA11HALLA_menu.Domain.csproj" />
+    <ProjectReference Include="..\VA11HALLA_menu.Infrastructure\VA11HALLA_menu.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

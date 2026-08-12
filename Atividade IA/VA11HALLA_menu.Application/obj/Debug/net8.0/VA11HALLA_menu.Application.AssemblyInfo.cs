@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VA11HALLA_menu.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b55e11a7d6856a80a7d7cb2e1937b97ff8fa9edc")]
 [assembly: System.Reflection.AssemblyProductAttribute("VA11HALLA_menu.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VA11HALLA_menu.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
